@@ -45,7 +45,6 @@
 * Système d'administration
     * [[Sauvegardes|Sauvegardes]]
     * [[Erreurs connues|Erreurs-connues]]
-        * [[CorruptSSTableException | CorruptSSTableException]]
     * [[Localisation des Logs|Localisation-Logs]]
     * [[API Google|API-Google]]
     * [[Système de sécurité|Systeme-securite]]
