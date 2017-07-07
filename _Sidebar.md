@@ -3,8 +3,8 @@
 * Communauté
     * [[La communauté ALA|Communaute-ALA]]
     * [[Présentations du projet ALA|Presentation-projet-ala]]
-    * [[Prévision|Prevision]]
-* Portails ALA en production
+    * [[Feuille de route|Feuille-route]]
+* Portails en production
     * [[Atlas of Living Australia|Environnement-production-ALA]]  
     * [[Atlas of Living Scotland|Environnement-production-ALS]]
     * [[GBIF Argentina|Environnement-production-GBIF-Argentina]] 
@@ -22,12 +22,12 @@
     * [[Pré-requis|Prerequis]]
     * [[Installation|Installation]]
 * Gestions des données dans les systèmes ALA
-    * [[Avant-Propos|Avant-propos]]
-    * [[Vocabulaire spécifique à ALA|Vocabulaire-specifique-ALA]]
     * [[Chargement des données|Chargement-donnees]]
-    * [[Télécharger des données|Telecharger-donnees]] 
-    * [[Mapping des données|Mapping-donnees]]
-    * [[Intégration des données|Integration-donnees]]
+    * [[Vocabulaire spécifique à ALA|Vocabulaire-specifique-ALA]]
+    * [[Etape 0 : Avant-Propos|Avant-propos]]
+    * [[Etape 1 : Télécharger des données|Telecharger-donnees]] 
+    * [[Etape 2 : Mapping des données|Mapping-donnees]]
+    * [[Etape 3 : Intégration des données|Integration-donnees]]
     * [[Liens GBIF-ALA|Liens-GBIF-ALA]]
     * [[Indexeur de nom|Indexer de nom]]
 * DataHub
