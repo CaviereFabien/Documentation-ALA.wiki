@@ -34,23 +34,23 @@
     * [[Présentation|Presentation]]    
 * Personnalisation
     * [[Bonnes pratiques de personnalisation|Bonnes-pratiques-personnalisation]]
+    * [[Personnalisation des applications web|Personnalisation-applications-web]]
     * [[Cas de personnalisation|Cas-personnalisation]]
-        * [[Personnalisation des applications web|Personnalisation-applications-web]]
-    * [[Modification MySQL|Mmodification-MySQL]]
-* Internalisation (i18n)
+    * [[Modifications MySQL|Mmodifications-MySQL]]
+* Internationalisation (i18n)
     * [[Introduction|Introduction]]
     * [[Traduction|Traduction]]
     * [[Problèmes connus|Problemes-connus]]
     * [[Gestion multilangues|Gestion-multilangues]]
 * Système d'administration
-    * [[Sauvegarde|Sauvegarde]]
+    * [[Sauvegardes|Sauvegardes]]
     * [[Erreurs connues|Erreurs-connues]]
         * [[CorruptSSTableException | CorruptSSTableException]]
     * [[Localisation des Logs|Localisation-Logs]]
     * [[API Google|API-Google]]
-    * [[Systemes de sécurité|Systemes-securite]]
-    * [[Version des Composants|Version-Composants]]
+    * [[Système de sécurité|Systeme-securite]]
+    * [[Version des composants|Version-composants]]
 * Contribution au projet global
     * [[Bonnes pratiques|Bonnes-pratiques]]
 * Cas d'étude
-    * [[Installation de Atlas of Living Scotland|Mettre-place-Atlas-of-Living-Scotland]]
+    * [[Installation d'Atlas of Living Scotland|Mettre-place-Atlas-of-Living-Scotland]]
