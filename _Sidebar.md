@@ -25,7 +25,7 @@
     * [[Chargement des données|Chargement-donnees]]
     * [[Vocabulaire spécifique à ALA|Vocabulaire-specifique-ALA]]
     * [[Etape 0 : Avant-Propos|Avant-propos]]
-    * [[Etape 1 : Télécharger des données|Telecharger-donnees]] 
+    * [[Etape 1 : Télécharger des données|Telecharger-des-donnees]] 
     * [[Etape 2 : Mapping des données|Mapping-donnees]]
     * [[Etape 3 : Intégration des données|Integration-donnees]]
     * [[Liens GBIF-ALA|Liens-GBIF-ALA]]
