@@ -17,7 +17,7 @@ Aide pour mapper la source de données vers l'institution et / ou la collection
 
 >Cliquez sur le nom de la colonne pour connaître les différents codes utilisés par cet ensemble de données
 
-__IMPORTANT: __ fonctionne avec des ressources dont le nombre d'occurrences est inférieur au nombre maximal de lignes dans Excel (environ 1 million)
+__IMPORTANT :__  fonctionne avec des ressources dont le nombre d'occurrences est inférieur au nombre maximal de lignes dans Excel (environ 1 million)
 
 ***
 
