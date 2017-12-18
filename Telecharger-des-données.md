@@ -2,15 +2,21 @@ Il y a 4 moyens de télécharger des données sur votre portail ; chacun d'eux e
 
 ## Créer une ressource de données sur le site ALA
 
-Accédez à votre interface d'administration à l'aide de l'URL suivante: <http://URL_de_votre_portail/collectory/manage/list>.
+Accédez à votre interface d'administration à l'aide de l'URL suivante : <http://URL_of-you-portal/collectory/manage/list>.
 
-Tout en bas de la page, deux fonctionnalités sont disponibles: 1) [Add all GBIF resource] (http://10.1.1.2/collectory/manage/gbifLoadCountry) pour un pays; 2) [Upload GBIF file] (http://10.1.1.2/collectory/dataResource/gbifUpload).
+Tout en bas de la page, deux fonctionnalités sont disponibles: 
+1) [Add all GBIF resource](http://10.1.1.2/collectory/manage/gbifLoadCountry) pour un pays; 
+2) [Upload GBIF file](http://10.1.1.2/collectory/dataResource/gbifUpload).
+
+
+***
+
 
 1. Cliquez sur "Upload" le fichier GBIF;
 1. Trouvez le fichier sur votre bureau et cliquez sur "Upload";
 1. Le résultat étant comme cette page:
 
-! [Résultat du téléchargement] (/ AtlasOfLivingAustralia / documentation / wiki / img / result_of_uploading.png)
+![Résultat du téléchargement](/AtlasOfLivingAustralia/documentation/wiki/img/result_of_uploading.png)
 
 Mémorisez bien l'UID : dr0 dans la première section. Cet UID sera utilisé pour l'étape suivante d'indexation et de traitement.
 
@@ -18,25 +24,25 @@ Lancer l'indexation et le traitement des données par rapport à la ressource de
 
 Ceci est fait via l'interface de ligne de commande. Maintenant, naviguez vers ala-install/vagagrant/ubuntu et lancez :
 
-    $ vagrant ssh
+    $ vagrant ssh
 
 Ensuite, selon que le répertoire de données appartient à root, continuez le reste en tant qu'utilisateur root:
 
-    $ sudo su
+    $ sudo su
 
 Démarrer la console biocache:
 
-    $ biocache
+    $ biocache
 
 Chargez, échantillonnez, procédéz, Indexez la ressource dr0 que nous venons de charger:
 
-    biocache> ingest -dr dr0
+    biocache> ingest -dr dr0
 
 À ce stade, consultez http://10.1.1.2/collectory/public/show/dr0 et vous pouvez voir que le site ALA a pris connaissance de ces enregistrements dans l'archive téléchargée.
-! [Après le téléchargement] (/AtlasOfLivingAustralia/documentation/wiki/img/after.png)
+![Après le téléchargement](/AtlasOfLivingAustralia/documentation/wiki/img/after.png)
 
 Cliquez sur le bouton "view records", vous devriez être en mesure de voir la carte des enregistrements:
-! [Après le téléchargement] (/ AtlasOfLivingAustralia/documentation/wiki/img/indexed.png)
+![Après le téléchargement](/ AtlasOfLivingAustralia/documentation/wiki/img/indexed.png)
 
 ## Ajouter toutes les ressources du GBIF pour un pays
 
@@ -56,8 +62,8 @@ A la fin, cliquez sur "Update data resources";
 
 1. Vous devez 'ingérer' les nouvelles données ; pour cela, allez dans le terminal et tapez :
 
-`$sudo biocache`
-`biocache>ingest -a`
+	`$sudo biocache`   
+	`biocache>ingest -a `
 
 
 @todo: le dernier moyen de téléchargement de données
