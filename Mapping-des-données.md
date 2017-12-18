@@ -5,7 +5,7 @@ Aide pour mapper la source de données vers l'institution et / ou la collection
 
 ***
 
-### SOLUTION 1 (_Solution utilisée sur le portail GBIF France_):
+### SOLUTION 1 (_Solution utilisée sur le portail GBIF France_) :
 
 >Télécharger le DwC-A en local
 
@@ -22,8 +22,8 @@ __IMPORTANT :__  fonctionne avec des ressources dont le nombre d'occurrences est
 ***
 
 ### SOLUTION 2:
- 
-> Vous pouvez aussi lancer l'indexation, il y a une ligne d'info avec cette information:
+
+> Vous pouvez aussi lancer l'indexation, il y a une ligne d'info avec cette information :
 
 >INFO: [DataLoader] - Les codes d'institution actuels pour la ressource de données
 
@@ -35,11 +35,11 @@ __IMPORTANT :__  fonctionne avec des ressources dont le nombre d'occurrences est
 
 ## Création du mappage
 
-Si les providersCodes spécifiques n'existent pas, entrez-les en utilisant la page "Manage provider code":
+Si les providersCodes spécifiques n'existent pas, entrez-les en utilisant la page "Manage provider code" :
 
 `http://URL_to_your_ALA_portal/providerCode/list`
 
-Créez le mappage du fournisseur entre la ressource de données, l'institution et/ou la collection dans la page suivante:
+Créez le mappage du fournisseur entre la ressource de données, l'institution et/ou la collection dans la page suivante :
 
 `http://URL_to_your_ALA_portal/providerMap/list`
 
@@ -51,7 +51,7 @@ Si la dataResource est un lien vers une collection :
 * si elle n'existe pas: cela crée la page de collection.
 * si elle existe : cela l'ajoute à la collection de l'utilisateur enregistré pour cette dataResource
 
-Reliez la dataResource à un établissement:
+Reliez la dataResource à un établissement :
 * si elle n'existe pas : cela crée la page de l'institution avec l'action de renseignement des métadonnées.
 * si elle existe : cela ajoute l'institution à l'utilisateur enregistré de cette dataResource.
 
