@@ -6,7 +6,7 @@ Il est possible d'avoir plusieurs applications Web avec une interface utilisateu
 * Configurer les champs de facet
 * Liste des cas de personnalisation (application web générique-hub)
 
-##Étapes de bases
+## Étapes de bases
 
 ### Créer et configurer le hub dans le collectory-hub
 
