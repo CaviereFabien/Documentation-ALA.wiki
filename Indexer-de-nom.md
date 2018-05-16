@@ -37,15 +37,15 @@ Maintenant, pour créer un index de nom :
 
     $ sudo nameindexer -dwca /data/lucene/sources/dwca-col-mammals
 
-(As 23 Jul 14, the default owner of /data is root so you need sudo to run nameindexer.)
+(A la date du 23/07/2014, le propriétaire par défaut de /data est root ; vous devez donc utiliser l'instruction sudo pour lancer le nameindexer.)
 
-Notice that here the 'dwca-col-mammals' is a directory extracted from dwca-col-mammals.zip. If you are working on your own checklist in DwC-A format, make sure you extract it before fire the nameindexer. Do `$ nameindexer -help` for more information.
+Notez que le 'dwca-col-mammals' est un dossier extrait de l'archive dwca-col-mammals.zip. Si vous travaillez sur votre propre liste de contrôle au format DwC-A, assurez-vous de l'extraire avant de lancer le nameindexer. Tapez `$ nameindexer -help` pour plus d'information.
 
-Test search to see if the name index has been built successfully:
+Tester la recherche pour voir si l'index de nom a été construit avec succès:
 
     $ sudo nameindexer -testSearch "Macropus rufus"
 
-And you should see:
+vous devez voir :
 
     Search for name
     ID: 6863103
@@ -57,29 +57,28 @@ And you should see:
     Synonym: null
     Match type: exactMatch
 
-That means you've got a working index.
+Cela confirmera que vous avez un index fonctionnel.
 
-After running the command above, `$ ls /data/lucene`, you'll see two new directories:
+Après avoir exécuté la commande suivante (une fois les instructions ci-dessus effectuées), `$ ls /data/lucene`, vous verrez deux nouveaux répertoires:
 
     namematching
     nmload-tmp
+Pour utilisez le nouveau index de nom, vous pouvez compresser ces deux répertoires, puis décompresser et remplacer le même qui est situé sur votre site de production. L'étape suivante consisterait à mettre à jour l'index Solr d'occurrence pour utiliser ce nouvel index de noms.
 
-To use the new name index, you can zip these two directories and unzip and replace the same one on your production site. The next step would be to update the occurrence Solr index to use this new name index.
-
-If only a few datasets with a rather small number (< ~5m) of record, you would simply run:
+Pour seulement quelques jeux de données ayant un nombre plutôt petit d'enregistrement (<~ 5m), vous exécuteriez simplement:
 
     biocache> index -dr [druid]
 
-But if it's more than that, you should do:
+Mais si c'est plus que ça, vous devrais faire :
 
     biocache> bulk-processor
 
-## Supported checklist formats
+## Formats de liste de contrôle pris en charge
 
-@Todo : Text to add (mayby images as well)
+@Todo : Texte à ajouter (avec images ?) 
 
-## About homonyms
+## À propos des homonymes
 
-The name indexing by default looks for `/data/lucene/sources/IRMNG_DWC_HOMONYMS` to analyse homonyms. If you have alternative homonyms to detect against, run `nameindexer` with `-irmng` flag and point to your own extracted homonym DwC-A.
+L'indexation des noms recherche, par défaut, dans `/data/lucene/sources/IRMNG_DWC_HOMONYMS` pour analyser les homonymes. Si vous avez d'autres homonymes à détecter, exécutez `nameindexer` avec le drapeau` -irmng` et pointez vers votre propre homonyme DwC-A que vous avez extrait.
 
-To avoid obvious homonym indexing error, you can provide taxonomy hints in the Collectory-hub when you edit the metadata of data resources by providing a taxonomy hint. The URL would be `/collectory/dataResource/edit/[druid]?page=%2Fshared%2FeditTaxonomyHints`. (Replace [druid] with your own.)
+Pour éviter une erreur d'indexation d'homonyme évidente, vous pouvez fournir des indicateurs de taxonomie dans le Collectory-hub lorsque vous modifiez les métadonnées des ressources de données en fournissant un indice de taxinomie. L'URL serait `/collectory/dataResource/edit/[druid]?page=%2Fshared%2FeditTaxonomyHints`. (Remplacez [druid] par le vôtre.)
