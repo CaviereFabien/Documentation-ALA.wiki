@@ -1,0 +1,3 @@
+C'est l'environnement de production actuel du GBIF Espagne. Actuellement, il n'y a pas de connexion entre le serveur d'images et le module generic-hub, mais le plan affiche les images stockées sur ce serveur en passant par le module generic-hub dans l'onglet images.
+
+![GBIF Spain production environment](https://cloud.githubusercontent.com/assets/3853645/12390734/ef758a88-bde2-11e5-9859-7eefb2f8e1ec.png)
