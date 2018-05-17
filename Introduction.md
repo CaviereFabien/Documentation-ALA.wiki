@@ -1,4 +1,4 @@
-# Internationalization (i18n)
+# Internationalisation (i18n)
 
 Grails utilise les standard Java pour [fournir l'internationalisation](http://grails.org/doc/latest/guide/i18n.html) - utilisant pour cela messages.properties et la [librairie tag g:message](http://grails.org/doc/latest/ref/Tags/message.html) à utiliser dans les pages GSP. La détection de la langue peut être déclenchée par le navigateur en fournissant une valeur **locale** ou en fournissant un paramètre de requête supplémentaire nommé **lang**. Exemple : ajouter `?lang=es` a une URL de requête.
 
