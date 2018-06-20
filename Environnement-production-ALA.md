@@ -1,3 +1,3 @@
-Ceci est une ancienne illustration de l'environnement de production pour ALA pour un sous-ensemble de composants ALA. Les principales différences sont que les hôtes ont changé, et que à présent, des équilibreurs de charge AWS et des machines virtuelles AWS sont utilisés. Des changements sont à venir pour faire passer Cassandra sur seul noeud a une version de cluster :
+Ceci est une ancienne illustration de l'environnement de production ALA avec un sous-ensemble de composants ALA. Les principales différences sont : les hôtes ont changé, et que à présent, des équilibreurs de charge AWS et des machines virtuelles AWS sont utilisés. Des changements sont à venir pour faire passer Cassandra (qui est sur un un seul noeud) a une version de cluster :
 
 ![Atlas of Living Australia](https://cloud.githubusercontent.com/assets/444897/12416212/fea5eee8-be97-11e5-999f-c1baf6927b36.jpg)
