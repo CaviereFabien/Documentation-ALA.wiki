@@ -5,7 +5,8 @@
     * [[Présentations du projet ALA|Presentation-projet-ala]]
     * [[Feuille de route|Feuille-route]]
 * Portails en production
-    * [[Atlas of Living Australia|Environnement-production-ALA]]  
+    * [[Atlas of Living Australia|Environnement-production-ALA]] 
+    * [[Canadensys|Environnement-de-production-de-Canadensys]] 
     * [[GBIF Argentina|Environnement-production-GBIF-Argentina]] 
     * [[GBIF France|Environnement-production-GBIF-France]]
     * [[GBIF Portugal|Environnement-production-GBIF-Portugal]]
