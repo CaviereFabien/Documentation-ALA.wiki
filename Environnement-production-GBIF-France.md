@@ -2,7 +2,7 @@
 
 The French data portal can be found here : http://portail.gbif.fr/
 
-The French data portal was launch officially on May, the 28th 2016 and was etablish to answers the consultation needs about data from GBIF French data holders. 3 sections are available on it : collections/dataset , occurence search and spatial portal. The spatial portal was launch on June, the 10th 2016 and is the second build on an ALA environment, after the Australian one. 
+The French data portal was launch officially on May, the 28th 2016 and was etablish to answers the consultation needs about data from GBIF French data holders. 3 sections are available on it : collections/dataset, occurence search and spatial portal. The spatial portal was launch on June, the 10th 2016 and is the second build on an ALA environment, after the Australian one. 
 
 The spatial portal official introduction can be found here : [Le portail national du GBIF France](http://formation.gbif.fr/main/document/showinframes.php?cidReq=10ANSDUGBIFFRANCE10JUIN2016&id_session=0&gidReq=0&gradebook=0&origin=&id=8) (French video)
 
@@ -10,8 +10,8 @@ One person, Marie-Elise Lecoq, was in charge of the portal development for 2015-
 
 ## Architecture
 
-The portal is hosting on the France-Grilles servers ; France-Grilles is a part of the [EGI network](www.egi.eu).
-The portal architecture is divise between several Virtual Machine (see diagram) : this was made this way because of the SOLR and Cassandra setup and requirements. 
+The portal is hosting on the France-Grilles servers; France-Grilles is a part of the [EGI network](www.egi.eu).
+The portal architecture is divise between several Virtual Machine (see diagram): this was made this way because of the SOLR and Cassandra setup and requirements. 
 
 Since we are an country with an UTF8 language, a certain amont on change is necessary on the code to adapt the French language specification for the portal. See the [GBIF France github](https://github.com/gbiffrance) for more informations about that.
 
