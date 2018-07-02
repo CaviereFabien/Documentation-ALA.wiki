@@ -1,8 +1,8 @@
 ## Introduction
 
-The Atlas of Living France portal (ALF portal) can be found here : http://portail.gbif.fr/
+The French data portal can be found here : http://portail.gbif.fr/
 
-The Atlas of Living France was launch officially on May, the 28th 2016 and was etablish to answers the consultation needs about data from GBIF French data holders. 3 sections are available on it : collections/dataset , occurence search and spatial portal. The spatial portal was launch on June, the 10th 2016 and is the second build on an ALA environment, after the Australian one. 
+The French data portal was launch officially on May, the 28th 2016 and was etablish to answers the consultation needs about data from GBIF French data holders. 3 sections are available on it : collections/dataset , occurence search and spatial portal. The spatial portal was launch on June, the 10th 2016 and is the second build on an ALA environment, after the Australian one. 
 
 The spatial portal official introduction can be found here : [Le portail national du GBIF France](http://formation.gbif.fr/main/document/showinframes.php?cidReq=10ANSDUGBIFFRANCE10JUIN2016&id_session=0&gidReq=0&gradebook=0&origin=&id=8) (French video)
 
@@ -27,9 +27,9 @@ Because of a incoming migration on France-Grilles servers, the VMs name will cha
 
 The portal will soon ingest Benin:
 - all Beninese data (datasets, data providers and institutions) will be inserted in the French portal
-- Data will be available with the Beninese style on the french portal
+- Data will be available with the Beninese style on the French portal
 - the portal will have a display to display [French data](https://github.com/gbiffrance/gbiffrance-layout) and Beninese data
 
 ## Stats
 
-@Todo : stats to add (data estimation ; what about in 5 years)
+Not available now
