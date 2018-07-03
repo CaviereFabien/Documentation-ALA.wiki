@@ -2,7 +2,7 @@
 
 The data portal of the GBIF France can be found on the GBIF France site, section "Consulter/Accès au portail français du GBIF"
 
-The 28th of May 2016, the GBIF France launched officially his data portal based on ALA. The main purpose for this portal was to provide datas about the French data publishers with more precise tools than the gbif.org. 3 sections are available: collections/dataset, occurence search and spatial portal. The spatial portal was launched on the 10th of June 2016. It the first one to be install by a developer outside the ALA Dev team.
+The 28th of May 2016, the GBIF France launched officially his data portal based on ALA. The main purpose for this portal is to provide data about the French data publishers with more precise tools than the GBIF.org. 3 sections are available: collections/dataset, occurence search and spatial portal. The spatial portal was launched on the 10th of June 2016. It the first one to be install by a developer outside the ALA Dev team.
 
 The spatial portal official introduction can be found here : [Le portail national du GBIF France](http://formation.gbif.fr/main/document/showinframes.php?cidReq=10ANSDUGBIFFRANCE10JUIN2016&id_session=0&gidReq=0&gradebook=0&origin=&id=8) (French video)
 
