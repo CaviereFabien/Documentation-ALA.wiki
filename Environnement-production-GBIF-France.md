@@ -1,19 +1,19 @@
 ## Introduction
 
-The data portal of the GBIF France can be found here : http://portail.gbif.fr/
+The data portal of the GBIF France can be found on the GBIF France site, section "Consulter/Accès au portail français du GBIF"
 
-The 28 of May 2016, the GBIF France launch officially his data portal. It was etablished to answers the consultation needs about data from GBIF French data holders. 3 sections are available on it : collections/dataset, occurence search and spatial portal. The spatial portal was launch on the 10 of June 2016 and is the second on an ALA environment, after the Australian one. 
+The 28th of May 2016, the GBIF France launched officially his data portal based on ALA. The main purpose for this portal was to provide datas about the French data publishers with more precise tools than the gbif.org. 3 sections are available: collections/dataset, occurence search and spatial portal. The spatial portal was launched on the 10th of June 2016. It the first one to be install by a developer outside the ALA Dev team.
 
 The spatial portal official introduction can be found here : [Le portail national du GBIF France](http://formation.gbif.fr/main/document/showinframes.php?cidReq=10ANSDUGBIFFRANCE10JUIN2016&id_session=0&gidReq=0&gradebook=0&origin=&id=8) (French video)
 
-One person, Marie-Elise Lecoq, was mostly in charge of the portal development. Fabien Caviere was occasionnaly helping on the translation of the portal.
+The GBIF France put only one developer to configure and install the data portal and the spatial portal. But the rest of the GBIF France team was occasionnaly helping on the translation of the portal.
 
 ## Architecture
 
-The portal is hosting on the France-Grilles servers; France-Grilles is a part of the [EGI network](www.egi.eu).
-The portal architecture is divise between several Virtual Machine (see diagram) to match the SOLR and Cassandra setup and requirements (who need their own VM. 
+The portal is hosting  by the university of Lille, partner of France-Grilles (French node of [EGI network](www.egi.eu)).
+The portal architecture is divided between several Virtual Machine (see diagram) to match the SOLR and Cassandra setup and requirements (who need their own VM) but also to separate modules. 
 
-Since French is an UTF8 language, a certain amont on change is necessary on the code to adapt the French language specification for the portal. See the [GBIF France github](https://github.com/gbiffrance) for more informations about that.
+Since French is an UTF8 language, a certain amont of code modification is necessary to adapt the data portal to the French language specification. See the [GBIF France github](https://github.com/gbiffrance) for more informations about that.
 
 ## Diagram
 
@@ -21,14 +21,13 @@ This is current production environment of GBIF France for the occurrence researc
 
 ![GBIF France architecture](https://github.com/gbiffrance/documentation/blob/master/screenshot/GBIF_France_architecture.PNG)
 
-Because of a incoming migration on France-Grilles servers, the VMs name will change but the global architecture will remains the same.
+Because of a incoming migration on our hosting new architecture, the VMs name will change but the global architecture will mostly remain the same.
 
 ## Mains local points to this portal
 
-The portal will soon ingest Benin:
-- all Beninese data (datasets, data providers and institutions) will be insert in the French portal
-- Data will be available with the Beninese style on the French portal
-- the portal will have a display to display [French data](https://github.com/gbiffrance/gbiffrance-layout) and Beninese data
+The portal will soon ingest Benin information:
+- all Beninese data (datasets, data providers and institutions) will be insert in the French collectory;
+- Modifications had been made to change the front according the page you visit. If you click on a Beninese data publisher, you will see GBIF Benin theme and in the same way, with a French data publisher and the GBIF French theme.
 
 ## Stats
 
