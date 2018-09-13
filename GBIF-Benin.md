@@ -1,3 +1,5 @@
+## Introduction
+
 The GBIF Benin portal can be found here: http://portail.gbifbenin.org/
 
 It is a Hub of the data portal of the GBIF France. 
